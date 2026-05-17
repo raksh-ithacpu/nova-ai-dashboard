@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  /* Dynamic micro smooth page fading interaction entry matrices */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-fadeIn {
+    animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  /* Custom functional glass container scrollbar elements tracking */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(34, 211, 238, 0.3);
+  }
+
+  /* Light Theme Specific Contrast Adaptive Resets */
+  .light-theme-override {
+    --tw-bg-opacity: 1;
+    background-color: rgb(241 245 249 / var(--tw-bg-opacity));
+    /* slate-100 */
+  }
+
+  .light-theme-override aside {
+    background-color: rgb(255 255 255 / 0.9);
+    border-color: rgb(226 232 240);
+  }
+
+  .light-theme-override header {
+    background-color: rgb(255 255 255 / 0.7);
+    border-color: rgb(226 232 240);
+  }
+
+  .light-theme-override h1,
+  .light-theme-override h2,
+  .light-theme-override h3,
+  .light-theme-override h4,
+  .light-theme-override p,
+  .light-theme-override text-slate-200,
+  .light-theme-override text-slate-100 {
+    color: rgb(15 23 42) !important;
+    /* slate-900 fallbacks */
+  }
+
+  .light-theme-override .text-slate-400,
+  .light-theme-override .text-slate-500 {
+    color: rgb(71 85 105) !important;
+    /* slate-600 */
+  }
+
+  .light-theme-override bg-slate-900\/40,
+  .light-theme-override .bg-slate-900\/40 {
+    background-color: rgb(255 255 255 / 0.8) !important;
+    border-color: rgb(226 232 240) !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  }
+
+  .light-theme-override input,
+  .light-theme-override textarea,
+  .light-theme-override select {
+    background-color: rgb(255 255 255) !important;
+    border-color: rgb(203 213 225) !important;
+    color: rgb(15 23 42) !important;
+  }
+}
